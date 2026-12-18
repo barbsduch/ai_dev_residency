@@ -1,0 +1,19 @@
+# Week 5: gate-check the Week 1 Claude skills on every push.
+# If any skill breaks the authoring rules, this check fails (red cross on GitHub).
+name: Validate skills
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-skills:
+    name: Week 1 Claude skills
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every skill follows the authoring rules
+        run: bash scripts/validate-skills.sh
