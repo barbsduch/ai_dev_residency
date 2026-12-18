@@ -1,5 +1,5 @@
 ---
-name: Writing UX Copy
+name: writing-ux-copy
 description: Writes, rewrites, and reviews UX copy and content design for enterprise B2B product UI - voice and tone by context (success, error, destructive, onboarding, empty), plain-language and sentence-case rules, button, heading, label, helper text, placeholder, tooltip, error, confirmation dialog, empty state, toast, banner, notification, email, and no-permission copy with character limits, accessible link and alt text, inclusive language, localization readiness, content testing (cloze, highlighter, comprehension, A/B), content audits, string inventories, glossaries, and string tables for developer handoff. Use when the user asks to write or fix microcopy, UX writing, content design, error messages, button labels, empty states, confirmation dialogs, tooltips, onboarding copy, notification or email copy, a voice and tone guide, a style guide, a terminology glossary, a content audit, string table, or says "make this copy clearer", "what should this button say", or "review the wording on this screen".
 ---
 
